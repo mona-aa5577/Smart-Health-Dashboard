@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Monitor Dashboard</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background-color: #f4f7f6; margin: 0; padding: 20px; }
+        .container { max-width: 800px; margin: auto; background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; }
+        .card-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px; }
+        .card { padding: 15px; border-radius: 8px; color: white; text-align: center; }
+        .heart { background-color: #e74c3c; }
+        .temp { background-color: #f39c12; }
+        .stat { font-size: 2em; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Patient Vital Signs (Live Feed)</h2>
+        <p>System Status: <span style="color: green; font-weight: bold;">Connected</span></p>
+        
+        <div class="card-grid">
+            <div class="card heart">
+                <div>Heart Rate</div>
+                <div class="stat">75 BPM</div>
+            </div>
+            <div class="card temp">
+                <div>Body Temperature</div>
+                <div class="stat">36.5°C</div>
+            </div>
+        </div>
+
+        <div style="margin-top: 30px; padding: 15px; background: #ecf0f1; border-radius: 5px;">
+            <strong>System Note:</strong> All values are within normal range. Sensors are operating correctly.
+        </div>
+    </div>
+</body>
+</html>
